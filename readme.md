@@ -1,4 +1,4 @@
-# Clean Youtube VTT
+# Batch Single Clean Youtube VTT
 
 Tool to clean and remove duplicate lines from YouTube auto-generated subtitles
 (.vtt files).
